@@ -8,7 +8,7 @@
 
 ## Official channels
 
-[Facebook](https://www.facebook.com/profile.php?id=61591896485022) · [Instagram @krahsapp](https://www.instagram.com/krahsapp/) · [TikTok @privatebdesign](https://tiktok.com/@privatebdesign)
+[Facebook](https://www.facebook.com/profile.php?id=61591896485022) · [Instagram @krahsapp](https://www.instagram.com/krahsapp/) · [TikTok @krahs.app](https://www.tiktok.com/@krahs.app) · [Snapchat @krahs.app](https://www.snapchat.com/@krahs.app)
 
 ## Explore KRAHS
 
