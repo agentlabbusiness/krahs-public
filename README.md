@@ -6,6 +6,10 @@
 
 [Official website](https://krahs.app/) · [eSIM](https://esim.krahs.app/) · [Secure Note](https://note.krahs.app/) · [File](https://note.krahs.app/send) · [DEV](https://dev.krahs.app/) · [Vision](VISION.md) · [Status](STATUS.md)
 
+## Official channels
+
+[Facebook](https://www.facebook.com/profile.php?id=61591896485022) · [Instagram @krahsapp](https://www.instagram.com/krahsapp/) · [TikTok @privatebdesign](https://tiktok.com/@privatebdesign)
+
 ## Explore KRAHS
 
 | Direction | Description | Where to learn more |
