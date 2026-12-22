@@ -1,6 +1,10 @@
 # KRAHS — Private by Design
 
-KRAHS is a privacy-oriented product ecosystem by DC ESCRYPT. Its public offering spans configurable GrapheneOS-based phones, travel connectivity, apparel and technical services. Alongside these products, KRAHS explores privacy-aware communication and recovery workflows.
+[![KRAHS Public — privacy-oriented product ecosystem](assets/krahs-public-banner.png)](https://krahs.app/)
+
+**A privacy-oriented product ecosystem by DC ESCRYPT.** Configurable GrapheneOS-based phones, travel connectivity, free private sharing tools, apparel and technical services. Alongside these products, KRAHS explores privacy-aware communication and recovery workflows.
+
+[Official website](https://krahs.app/) · [eSIM](https://esim.krahs.app/) · [Secure Note](https://note.krahs.app/) · [File](https://note.krahs.app/send) · [DEV](https://dev.krahs.app/) · [Vision](VISION.md) · [Status](STATUS.md)
 
 ## Explore KRAHS
 
@@ -20,6 +24,16 @@ KRAHS is a privacy-oriented product ecosystem by DC ESCRYPT. Its public offering
 - **[File](https://note.krahs.app/send):** share photos, videos or archives by one-time link. The published limits are 500 MB on desktop and 200 MB on mobile; multiple files are bundled in the browser. The service describes browser-side encryption, optional password and deletion after a completed download or 24 hours, whichever comes first.
 
 The public interfaces were observed on 22 December 2026. These are service-described protections, not an independent cryptographic audit or a promise of absolute security. Use trusted devices and share links through a suitable channel.
+
+## Product in pictures
+
+[![KRAHS public homepage — 22 December 2026](https://github.com/user-attachments/assets/dbd82d78-f59c-4015-ba57-54212958afc3)](https://krahs.app/)
+
+| [Secure Note](https://note.krahs.app/) | [File](https://note.krahs.app/send) |
+| --- | --- |
+| [![Secure Note — blank form](https://github.com/user-attachments/assets/6b1386b6-9a2a-4b2d-af4f-f1bc4636174f)](https://note.krahs.app/) | [![File — blank form](https://github.com/user-attachments/assets/8c9ba76e-e097-4763-b1a9-805eb1a83487)](https://note.krahs.app/send) |
+
+*Actual public-interface captures, 22 December 2026. Images link directly to the live products; earlier captures are archived in [assets](assets/).* 
 
 ## What this repository is
 
