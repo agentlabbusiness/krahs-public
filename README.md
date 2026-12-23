@@ -20,7 +20,8 @@
 | Secure Note | Free one-time private notes with optional password and expiry | [Create a note](https://note.krahs.app/) |
 | File | Free one-time encrypted file sharing | [Send a file](https://note.krahs.app/send) |
 | KRAHS DEV | AI automation, development and technical service requests | [Services](https://dev.krahs.app/services/) |
-| Research | Crux, communications, private monitoring and recovery | [Vision](VISION.md) · [Status](STATUS.md) |
+| Development direction | Modular multi-protocol communication and independent private connectivity | [Vision](VISION.md) · [Status](STATUS.md) |
+| Research | CRUX adaptive delivery, Private Channel, Restore and compartmentalisation | [Vision](VISION.md) · [Status](STATUS.md) |
 
 ## Free privacy utilities
 
@@ -38,6 +39,16 @@ The public interfaces were observed on 22 December 2026. These are service-descr
 | [![Secure Note — blank form](https://github.com/user-attachments/assets/6b1386b6-9a2a-4b2d-af4f-f1bc4636174f)](https://note.krahs.app/) | [![File — blank form](https://github.com/user-attachments/assets/8c9ba76e-e097-4763-b1a9-805eb1a83487)](https://note.krahs.app/send) |
 
 *Actual public-interface captures, 22 December 2026. Images link directly to the live products; earlier captures are archived in [assets](assets/).* 
+
+## Development direction
+
+KRAHS is evolving towards a modular, multi-protocol communication ecosystem built around open standards, interoperability and infrastructure under KRAHS control.
+
+The initial messaging development target is IRC/IRCv3 interoperability, with XMPP/Jabber and other compatible standards planned for later consideration. **IRC-first, not IRC-only.** CHANNEL is the communication direction; CRUX is a separate long-term research direction for adaptive message delivery. Private connectivity is an independent development direction.
+
+Encrypted transport is a requirement, not evidence of end-to-end encryption or a released messenger. See [Vision](VISION.md) and [Project status](STATUS.md) for the distinction between available offerings, development targets and research concepts.
+
+KRAHS Genesis is an independent art and culture concept. It has not launched; no mint or sale is open.
 
 ## What this repository is
 
